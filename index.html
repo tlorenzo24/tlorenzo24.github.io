@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lorenzo Trumino · AI &amp; Automation</title>
+  <meta name="description" content="Lorenzo Trumino: software, automazioni e agenti AI per il mondo dell'energia. Gestionale, area agenti, comparatore bollette e altri progetti.">
+  <meta property="og:title" content="Lorenzo Trumino · AI &amp; Automation">
+  <meta property="og:description" content="Software, automazioni e agenti AI per il mondo dell'energia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tlorenzo24.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__in">
+    <a href="#top" class="nav__logo">Lorenzo Trumino</a>
+    <nav aria-label="Sezioni">
+      <a href="#progetti">Progetti</a>
+      <a href="#ufficio">L'Ufficio</a>
+      <a href="#chi">Chi sono</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Apertura -->
+  <section class="hero">
+    <p class="eyebrow">AI &amp; Automation · Data &amp; Energia</p>
+    <h1>Software che lavora.<br>Così le persone no.</h1>
+    <p class="hero__sub">Sono Lorenzo. Costruisco il gestionale, il portale agenti e il comparatore bollette di un'azienda di luce, gas e telefonia.</p>
+    <div class="links">
+      <a href="#progetti">Guarda i progetti ›</a>
+      <a href="assets/cv-lorenzo-trumino.pdf" download>Scarica il CV ›</a>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="In numeri">
+    <div><strong>−90%</strong><span>di lavoro manuale nei flussi automatizzati</span></div>
+    <div><strong>1.000+</strong><span>utenze luce e gas nel database</span></div>
+    <div><strong>2026</strong><span>il gestionale va in produzione</span></div>
+  </section>
+
+  <!-- Progetti di lavoro -->
+  <section id="progetti" class="band band--grey">
+    <div class="wrap">
+      <h2 class="title">Progetti.</h2>
+
+      <article class="feature reveal">
+        <p class="eyebrow eyebrow--orange">In sviluppo</p>
+        <h3>Comparatore bollette</h3>
+        <p class="feature__sub">Carichi la bolletta. Ti dice quanto risparmi.</p>
+        <p class="muted">Ricostruisce la bolletta voce per voce, con le regole ARERA, e la confronta con le nostre offerte. Arriverà sui totem self-service.</p>
+        <div class="bill" aria-hidden="true">
+          <div class="bill__row"><span>Oggi</span><div class="bill__bar bill__bar--old"></div></div>
+          <div class="bill__row"><span>Con noi</span><div class="bill__bar bill__bar--new"></div></div>
+          <p class="bill__note">Il risparmio, calcolato sulla bolletta vera del cliente.</p>
+        </div>
+      </article>
+
+      <div class="grid2">
+        <article class="tile reveal">
+          <h3>Gestionale MyZeus</h3>
+          <p class="tile__sub">Clienti, forniture e contratti. In un posto solo.</p>
+          <p class="muted">Ticket interni, controlli di fatturazione, file per i servizi di rete. In produzione da settembre 2026, al posto di Excel e del vecchio sistema.</p>
+          <p class="stack">Django · React · PostgreSQL</p>
+        </article>
+        <article class="tile reveal">
+          <h3>Area agenti</h3>
+          <p class="tile__sub">Dove la rete vendita firma i contratti.</p>
+          <p class="muted">Firma con codice SMS, ticket col backoffice, offerte e campagne. Le CTE delle nuove offerte si compilano da sole.</p>
+          <p class="stack">FastAPI · AWS S3 · HubSpot</p>
+        </article>
+        <article class="tile reveal">
+          <h3>Preventivatore</h3>
+          <p class="tile__sub">Il comparatore, in tasca all'agente.</p>
+          <p class="muted">Un programma per Windows: l'agente sceglie un'offerta e mostra subito al cliente quanto risparmierebbe.</p>
+          <p class="stack">Python · App per Windows</p>
+        </article>
+        <article class="tile reveal">
+          <h3>Assistente AI</h3>
+          <p class="tile__sub">Le risposte su SII e ARERA, subito.</p>
+          <p class="muted">Base di conoscenza e chatbot che si aggiornano da soli e raccolgono i commenti di chi li usa.</p>
+          <p class="stack">Claude API · RAG · n8n</p>
+        </article>
+      </div>
+
+      <p class="note">Sono progetti aziendali: qui trovi cosa fanno, non il codice.</p>
+    </div>
+  </section>
+
+  <!-- Progetto personale -->
+  <section id="ufficio" class="band band--black">
+    <div class="wrap center">
+      <p class="eyebrow eyebrow--grey">Progetto personale</p>
+      <h2 class="big">L'Ufficio.<br><span>Dove lavorano i miei agenti AI.</span></h2>
+      <p class="lead">Una stanza per ogni progetto. Jarvis fa il manager e ogni mattina mi manda il riassunto sul telefono. La produzione? Solo col mio sì.</p>
+      <p class="stack stack--dark">Python · Claude Agent SDK · ~2.200 test</p>
+      <img class="shot reveal" src="assets/ufficio.png" width="1281" height="833" loading="lazy"
+           alt="La pianta dell'ufficio in pixel art: le stanze dei progetti, le scrivanie degli agenti e l'ufficio di Jarvis.">
+    </div>
+  </section>
+
+  <!-- Chi sono -->
+  <section id="chi" class="wrap section">
+    <h2 class="title">Chi sono.</h2>
+    <div class="grid2">
+      <div class="tile tile--grey">
+        <p class="eyebrow">Competenze</p>
+        <p class="list">Python, SQL, Django, FastAPI, React.<br>Claude API, RAG, n8n.<br>PostgreSQL, Metabase, R.<br>Mercato energetico: SII, ARERA, GME.</p>
+      </div>
+      <div class="tile tile--grey">
+        <p class="eyebrow">Formazione</p>
+        <p class="list">Magistrale in Data Science, Roma Tre.<br>Laurea in Economia e Big Data, Roma Tre.</p>
+        <p class="muted">Tesi sul rischio di credito con il machine learning, su 2 milioni di prestiti.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contatti" class="band band--grey">
+  <div class="wrap center">
+    <h2 class="title title--small">Parliamone.</h2>
+    <div class="links">
+      <a href="mailto:lorenzotrumino24@gmail.com">Email ›</a>
+      <a href="https://www.linkedin.com/in/lorenzo-trumino-742349230" target="_blank" rel="noopener">LinkedIn ›</a>
+      <a href="https://github.com/tlorenzo24" target="_blank" rel="noopener">GitHub ›</a>
+      <a href="assets/cv-lorenzo-trumino.pdf" download>CV ›</a>
+    </div>
+    <p class="copy">© 2026 Lorenzo Trumino</p>
+  </div>
+</footer>
+
+<script>
+  // Le schede compaiono con una piccola dissolvenza quando entrano nello schermo.
+  // Senza JavaScript, o con «riduci movimento», si vedono subito.
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('anim');
+    const io = new IntersectionObserver((voci) => {
+      voci.forEach((v) => { if (v.isIntersecting) { v.target.classList.add('in'); io.unobserve(v.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  }
+</script>
+</body>
+</html>
