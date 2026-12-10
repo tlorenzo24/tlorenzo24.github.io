@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -43,12 +43,11 @@
   </section>
 
   <section class="stats" aria-label="In numeri">
-    <!-- Tabellone da aeroporto: le tessere girano e si fermano sul numero. I mesi si calcolano da soli da gennaio 2026.
-         Il testo dentro .board si vede solo senza JavaScript; .sr è per i lettori di schermo. -->
-    <div class="kpi"><div class="board" data-valore="11" data-dal="2026-01" aria-hidden="true">11</div><strong class="sr">11</strong><span class="kpi__label">mesi di lavoro</span></div>
-    <div class="kpi"><div class="board" data-valore="5" aria-hidden="true">5</div><strong class="sr">5</strong><span class="kpi__label">strumenti costruiti da zero</span></div>
-    <div class="kpi"><div class="board" data-valore="300+" aria-hidden="true">300+</div><strong class="sr">300+</strong><span class="kpi__label">rilasci tra CRM e dealer station</span></div>
-    <div class="kpi"><div class="board" data-valore="150+" aria-hidden="true">150+</div><strong class="sr">150+</strong><span class="kpi__label">pratiche firmate nella dealer station</span></div>
+    <!-- I mesi si calcolano da soli da gennaio 2026 (script.js). -->
+    <div class="kpi reveal"><strong class="kpi__num" data-dal="2026-01">11</strong><span class="kpi__label">mesi di lavoro</span></div>
+    <div class="kpi reveal"><strong class="kpi__num">5</strong><span class="kpi__label">strumenti costruiti da zero</span></div>
+    <div class="kpi reveal"><strong class="kpi__num">300+</strong><span class="kpi__label">rilasci tra CRM e dealer station</span></div>
+    <div class="kpi reveal"><strong class="kpi__num">150+</strong><span class="kpi__label">pratiche firmate nella dealer station</span></div>
   </section>
 
   <!-- Progetti di lavoro -->
@@ -142,6 +141,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=4" defer></script>
 </body>
 </html>
