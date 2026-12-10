@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
   <section class="hero">
     <p class="eyebrow">Data &amp; Automation · ESCo e Telco</p>
     <h1>Dove c'è un processo,<br>c'è un modo più semplice.</h1>
-    <p class="hero__sub">Sono Lorenzo. Amo i dati e capire come funzionano i processi che fanno girare un'azienda. Nel mondo delle ESCo e delle telco costruisco gestionali, portali e automazioni che tolgono alle persone il lavoro ripetitivo.</p>
+    <p class="hero__sub">Sono Lorenzo. Amo i dati e capire come funzionano i processi che fanno girare un'azienda. Nel mondo delle ESCo e delle telco sviluppo il CRM aziendale, la dealer station per la rete vendita e le automazioni che tolgono alle persone il lavoro ripetitivo.</p>
     <div class="links">
       <a href="#progetti">Guarda i progetti ›</a>
       <a href="assets/cv-lorenzo-trumino.pdf" download>Scarica il CV ›</a>
@@ -43,11 +43,12 @@
   </section>
 
   <section class="stats" aria-label="In numeri">
-    <!-- I numeri salgono da 0 quando entrano nello schermo. I mesi si calcolano da soli da gennaio 2026. -->
-    <div><strong class="count" data-dal="2026-01">11</strong><span>mesi di lavoro</span></div>
-    <div><strong class="count" data-a="5">5</strong><span>strumenti costruiti da zero</span></div>
-    <div><strong class="count" data-a="300" data-dopo="+">300+</strong><span>rilasci di gestionale e area agenti</span></div>
-    <div><strong class="count" data-a="150" data-dopo="+">150+</strong><span>pratiche firmate nell'area agenti</span></div>
+    <!-- Tabellone da aeroporto: le tessere girano e si fermano sul numero. I mesi si calcolano da soli da gennaio 2026.
+         Il testo dentro .board si vede solo senza JavaScript; .sr è per i lettori di schermo. -->
+    <div class="kpi"><div class="board" data-valore="11" data-dal="2026-01" aria-hidden="true">11</div><strong class="sr">11</strong><span class="kpi__label">mesi di lavoro</span></div>
+    <div class="kpi"><div class="board" data-valore="5" aria-hidden="true">5</div><strong class="sr">5</strong><span class="kpi__label">strumenti costruiti da zero</span></div>
+    <div class="kpi"><div class="board" data-valore="300+" aria-hidden="true">300+</div><strong class="sr">300+</strong><span class="kpi__label">rilasci tra CRM e dealer station</span></div>
+    <div class="kpi"><div class="board" data-valore="150+" aria-hidden="true">150+</div><strong class="sr">150+</strong><span class="kpi__label">pratiche firmate nella dealer station</span></div>
   </section>
 
   <!-- Progetti di lavoro -->
@@ -141,53 +142,6 @@
   </div>
 </footer>
 
-<script>
-  const conteggi = document.querySelectorAll('.count');
-
-  // I mesi di lavoro: da gennaio 2026 a oggi, ricalcolati a ogni visita.
-  conteggi.forEach((el) => {
-    if (!el.dataset.dal) return;
-    const [anno, mese] = el.dataset.dal.split('-').map(Number);
-    const oggi = new Date();
-    const mesi = Math.max(1, (oggi.getFullYear() - anno) * 12 + (oggi.getMonth() + 1 - mese));
-    el.dataset.a = mesi;
-    el.textContent = mesi;
-    if (mesi === 1) el.nextElementSibling.textContent = 'mese di lavoro';
-  });
-
-  const mostra = (el, n) => { el.textContent = n.toLocaleString('it-IT') + (el.dataset.dopo || ''); };
-
-  // Il numero sale da 0 al valore finale, rallentando verso la fine.
-  const conta = (el) => {
-    const fine = Number(el.dataset.a);
-    const durata = 1600;
-    let inizio = null;
-    const passo = (ora) => {
-      if (inizio === null) inizio = ora;
-      const t = Math.min(1, Math.max(0, (ora - inizio) / durata));
-      mostra(el, Math.round(fine * (1 - Math.pow(1 - t, 3))));
-      if (t < 1) requestAnimationFrame(passo);
-    };
-    requestAnimationFrame(passo);
-    // Garanzia: anche se il browser rallenta le animazioni, alla fine il numero è quello giusto.
-    setTimeout(() => mostra(el, fine), durata + 300);
-  };
-
-  // Le schede compaiono con una piccola dissolvenza e i numeri salgono quando entrano nello schermo.
-  // Senza JavaScript, o con «riduci movimento», si vede subito tutto com'è.
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.documentElement.classList.add('anim');
-    const io = new IntersectionObserver((voci) => {
-      voci.forEach((v) => {
-        if (!v.isIntersecting) return;
-        if (v.target.classList.contains('count')) conta(v.target);
-        else v.target.classList.add('in');
-        io.unobserve(v.target);
-      });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-    conteggi.forEach((el) => { mostra(el, 0); io.observe(el); });
-  }
-</script>
+<script src="script.js?v=3" defer></script>
 </body>
 </html>
