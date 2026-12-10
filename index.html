@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lorenzo Trumino · AI &amp; Automation</title>
-  <meta name="description" content="Lorenzo Trumino: trasformo i processi manuali in sistemi automatici. CRM, dealer station, comparatore bollette e altri progetti.">
+  <meta name="description" content="Lorenzo Trumino: trasformo i processi manuali in sistemi automatici. CRM, dealer station, Marty il comparatore delle bollette e altri progetti.">
   <meta property="og:title" content="Lorenzo Trumino · AI &amp; Automation">
   <meta property="og:description" content="Trasformo i processi manuali in sistemi automatici.">
   <meta property="og:type" content="website">
@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -55,16 +55,52 @@
     <div class="wrap">
       <h2 class="title">Progetti.</h2>
 
-      <article class="feature reveal">
-        <p class="eyebrow eyebrow--orange">In sviluppo</p>
-        <h3>Comparatore bollette</h3>
-        <p class="feature__sub">Carichi la bolletta. Ti dice quanto risparmi.</p>
-        <p class="muted">Ricostruisce la bolletta voce per voce, con le regole ARERA, e la confronta con le nostre offerte. Arriverà sui totem self-service.</p>
-        <div class="bill" aria-hidden="true">
-          <div class="bill__row"><span>Oggi</span><div class="bill__bar bill__bar--old"></div></div>
-          <div class="bill__row"><span>Con noi</span><div class="bill__bar bill__bar--new"></div></div>
-          <p class="bill__note">Il risparmio, calcolato sulla bolletta vera del cliente.</p>
+      <article class="feature marty">
+        <p class="eyebrow eyebrow--green reveal">In produzione dal 12 novembre 2026</p>
+        <h3 class="reveal">Marty</h3>
+        <p class="feature__sub reveal">Il comparatore che legge la bolletta.</p>
+        <p class="muted reveal">Carichi la bolletta, scopri quanto risparmi, firmi dal telefono. Luce, gas, cellulare e internet in un solo confronto.</p>
+
+        <ol class="telefoni reveal">
+          <li><figure class="tel"><img src="assets/marty/1-ingresso.webp" width="520" height="1125" loading="lazy" alt="La pagina di ingresso di Marty: «Quanto risparmi con MyZeus?» e il pulsante per scoprire il risparmio."></figure><span><b>1</b>Entri dal link</span></li>
+          <li><figure class="tel"><img src="assets/marty/2-bolletta.webp" width="520" height="1125" loading="lazy" alt="Marty mostra cosa ha letto nella bolletta: fornitore, offerta, consumo annuo, prezzi e periodo."></figure><span><b>2</b>Legge la bolletta</span></li>
+          <li><figure class="tel"><img src="assets/marty/3-risparmio.webp" width="520" height="1125" loading="lazy" alt="Il risultato: risparmio stimato nel primo anno di circa 490 euro, con la scelta fra prezzo variabile e fisso."></figure><span><b>3</b>Vedi il risparmio</span></li>
+          <li><figure class="tel"><img src="assets/marty/4-firma.webp" width="520" height="1125" loading="lazy" alt="La firma: il codice di sei cifre ricevuto via SMS e il pulsante Conferma."></figure><span><b>4</b>Firmi con un SMS</span></li>
+        </ol>
+        <p class="nota-schermate">Schermate della pagina in produzione, con un cliente d'esempio: nomi e numeri sono inventati.</p>
+
+        <div class="punti reveal">
+          <div><h4>Legge la bolletta</h4><p>Da un PDF o da una foto, con l'AI. E mostra al cliente che cosa ha capito, così può correggerlo.</p></div>
+          <div><h4>Fa conti veri</h4><p>Parte dai prezzi e dai consumi scritti in bolletta, con le tariffe ARERA e i prezzi all'ingrosso del GME.</p></div>
+          <div><h4>Si firma dal telefono</h4><p>Dal risultato al contratto in pochi minuti, con un codice via SMS. Niente moduli di carta.</p></div>
         </div>
+
+        <blockquote class="principio reveal">
+          <p>«Il numero mostrato al cliente deve essere vero: un risparmio gonfiato è una promessa che la prima bolletta smentisce.»</p>
+          <cite>Il principio con cui l'ho costruito. Per questo il risparmio è sempre arrotondato per difetto.</cite>
+        </blockquote>
+
+        <div class="tappe reveal">
+          <p class="eyebrow">Dal primo disegno alla produzione in 5 settimane</p>
+          <ol>
+            <li><b>6 ott</b>Il disegno</li>
+            <li><b>8 ott</b>Il primo codice</li>
+            <li><b>20 ott</b>La firma online</li>
+            <li><b>4 nov</b>Il primo collaudo completo</li>
+            <li class="fatto"><b>12 nov</b>In produzione</li>
+          </ol>
+        </div>
+
+        <div class="canali reveal">
+          <p class="eyebrow">Un motore, tre canali</p>
+          <ul>
+            <li><span class="stato stato--ok">In produzione</span><strong>Il sito</strong>Le famiglie fanno il confronto da sole.</li>
+            <li><span class="stato stato--ok">In produzione</span><strong>Il preventivatore</strong>Lo usano gli agenti nella dealer station.</li>
+            <li><span class="stato">In progettazione</span><strong>Il totem in negozio</strong>Un PC touch nel punto vendita.</li>
+          </ul>
+        </div>
+
+        <p class="stack">FastAPI · Claude API · PostgreSQL · Stripe</p>
       </article>
 
       <div class="grid2">
@@ -83,8 +119,8 @@
         <article class="tile reveal">
           <h3>Preventivatore</h3>
           <p class="tile__sub">Il comparatore, in tasca all'agente.</p>
-          <p class="muted">Un programma per Windows: l'agente sceglie un'offerta e mostra subito al cliente quanto risparmierebbe.</p>
-          <p class="stack">Python · App per Windows</p>
+          <p class="muted">Nella dealer station: l'agente sceglie l'offerta, carica la bolletta del cliente e scarica il preventivo in PDF, con gli stessi conti di Marty.</p>
+          <p class="stack">Stesso motore di Marty · PDF</p>
         </article>
         <article class="tile reveal">
           <h3>Assistente AI</h3>
