@@ -19,12 +19,12 @@
 
 <header class="nav">
   <div class="nav__in">
-    <a href="#top" class="nav__logo">Lorenzo Trumino</a>
+    <a href="#top" class="nav__logo" data-t="t1">Lorenzo Trumino</a>
     <nav aria-label="Sezioni">
-      <a href="#progetti">Progetti</a>
-      <a href="#ufficio">L'Ufficio</a>
-      <a href="#chi">Chi sono</a>
-      <a href="#contatti">Contatti</a>
+      <a href="#progetti" data-t="t2">Progetti</a>
+      <a href="#ufficio" data-t="t3">L'Ufficio</a>
+      <a href="#chi" data-t="t4">Chi sono</a>
+      <a href="#contatti" data-t="t5">Contatti</a>
     </nav>
   </div>
 </header>
@@ -33,161 +33,161 @@
 
   <!-- Apertura -->
   <section class="hero">
-    <p class="eyebrow"><span class="eyebrow__nome">Lorenzo Trumino</span><span class="eyebrow__sep"> · </span>Data &amp; Automation · ESCo e Telco</p>
-    <h1>Trasformo i processi manuali <br>in sistemi automatici.</h1>
-    <p class="hero__sub">Laureando in Data Science. Costruisco piattaforme operative, pipeline dati e strumenti basati sull'AI che eliminano il lavoro manuale: dai CRM e portali per reti vendita fino a knowledge base normative e sistemi phygital.</p>
+    <p class="eyebrow" data-t="t6"><span class="eyebrow__nome">Lorenzo Trumino</span><span class="eyebrow__sep"> · </span>Data &amp; Automation · ESCo e Telco</p>
+    <h1 data-t="t7">Trasformo i processi manuali <br>in sistemi automatici.</h1>
+    <p class="hero__sub" data-t="t8">Laureando in Data Science. Costruisco piattaforme operative, pipeline dati e strumenti basati sull'AI che eliminano il lavoro manuale: dai CRM e portali per reti vendita fino a knowledge base normative e sistemi phygital.</p>
     <div class="links">
-      <a href="#progetti">Guarda i progetti ›</a>
-      <a href="assets/cv-lorenzo-trumino.pdf" download>Scarica il CV ›</a>
+      <a href="#progetti" data-t="t9">Guarda i progetti ›</a>
+      <a href="assets/cv-lorenzo-trumino.pdf" download data-t="t10">Scarica il CV ›</a>
     </div>
   </section>
 
   <section class="stats" aria-label="In numeri">
     <!-- I mesi si calcolano da soli da gennaio 2026 (script.js). -->
-    <div class="kpi reveal"><strong class="kpi__num" data-dal="2026-01">11</strong><span class="kpi__label">mesi di lavoro</span></div>
-    <div class="kpi reveal"><strong class="kpi__num">5</strong><span class="kpi__label">strumenti costruiti da zero</span></div>
-    <div class="kpi reveal"><strong class="kpi__num">300+</strong><span class="kpi__label">rilasci tra CRM e dealer station</span></div>
-    <div class="kpi reveal"><strong class="kpi__num">150+</strong><span class="kpi__label">pratiche firmate nella dealer station</span></div>
+    <div class="kpi reveal"><strong class="kpi__num" data-dal="2026-01">11</strong><span class="kpi__label" data-t="t11">mesi di lavoro</span></div>
+    <div class="kpi reveal"><strong class="kpi__num" data-t="t12">5</strong><span class="kpi__label" data-t="t13">strumenti costruiti da zero</span></div>
+    <div class="kpi reveal"><strong class="kpi__num" data-t="t14">300+</strong><span class="kpi__label" data-t="t15">rilasci tra CRM e dealer station</span></div>
+    <div class="kpi reveal"><strong class="kpi__num" data-t="t16">150+</strong><span class="kpi__label" data-t="t17">pratiche firmate nella dealer station</span></div>
   </section>
 
   <!-- Progetti di lavoro -->
   <section id="progetti" class="band band--grey">
     <div class="wrap">
-      <h2 class="title">Progetti.</h2>
+      <h2 class="title" data-t="t18">Progetti.</h2>
 
       <article class="feature caso marty">
         <img class="caso__logo reveal" src="assets/myzeus-logo.webp" width="363" height="96" alt="MyZeus">
-        <p class="eyebrow eyebrow--green reveal">In produzione dal 12 novembre 2026</p>
-        <h3 class="reveal">Marty</h3>
-        <p class="feature__sub reveal">Il comparatore che legge la bolletta.</p>
-        <p class="muted reveal">Carichi la bolletta, scopri quanto risparmi, firmi dal telefono. Luce, gas, cellulare e internet in un solo confronto.</p>
+        <p class="eyebrow eyebrow--green reveal" data-t="t19">In produzione dal 12 novembre 2026</p>
+        <h3 class="reveal" data-t="t20">Marty</h3>
+        <p class="feature__sub reveal" data-t="t21">Il comparatore che legge la bolletta.</p>
+        <p class="muted reveal" data-t="t22">Carichi la bolletta, scopri quanto risparmi, firmi dal telefono. Luce, gas, cellulare e internet in un solo confronto.</p>
 
         <ol class="telefoni reveal">
-          <li><figure class="tel"><img src="assets/marty/1-ingresso.webp" width="520" height="1125" loading="lazy" alt="La pagina di ingresso di Marty: «Quanto risparmi con MyZeus?» e il pulsante per scoprire il risparmio."><span class="fittizi">Dati fittizi</span></figure><span><b>1</b>Entri dal link</span></li>
-          <li><figure class="tel"><img src="assets/marty/2-bolletta.webp" width="520" height="1125" loading="lazy" alt="Marty mostra cosa ha letto nella bolletta: fornitore, offerta, consumo annuo, prezzi e periodo."><span class="fittizi">Dati fittizi</span></figure><span><b>2</b>Legge la bolletta</span></li>
-          <li><figure class="tel"><img src="assets/marty/3-risparmio.webp" width="520" height="1125" loading="lazy" alt="Il risultato: risparmio stimato nel primo anno di circa 490 euro, con la scelta fra prezzo variabile e fisso."><span class="fittizi">Dati fittizi</span></figure><span><b>3</b>Vedi il risparmio</span></li>
-          <li><figure class="tel"><img src="assets/marty/4-firma.webp" width="520" height="1125" loading="lazy" alt="La firma: il codice di sei cifre ricevuto via SMS e il pulsante Conferma."><span class="fittizi">Dati fittizi</span></figure><span><b>4</b>Firmi con un SMS</span></li>
+          <li><figure class="tel"><img src="assets/marty/1-ingresso.webp" width="520" height="1125" loading="lazy" alt="La pagina di ingresso di Marty: «Quanto risparmi con MyZeus?» e il pulsante per scoprire il risparmio."><span class="fittizi" data-t="t23">Dati fittizi</span></figure><span data-t="t24"><b>1</b>Entri dal link</span></li>
+          <li><figure class="tel"><img src="assets/marty/2-bolletta.webp" width="520" height="1125" loading="lazy" alt="Marty mostra cosa ha letto nella bolletta: fornitore, offerta, consumo annuo, prezzi e periodo."><span class="fittizi" data-t="t25">Dati fittizi</span></figure><span data-t="t26"><b>2</b>Legge la bolletta</span></li>
+          <li><figure class="tel"><img src="assets/marty/3-risparmio.webp" width="520" height="1125" loading="lazy" alt="Il risultato: risparmio stimato nel primo anno di circa 490 euro, con la scelta fra prezzo variabile e fisso."><span class="fittizi" data-t="t27">Dati fittizi</span></figure><span data-t="t28"><b>3</b>Vedi il risparmio</span></li>
+          <li><figure class="tel"><img src="assets/marty/4-firma.webp" width="520" height="1125" loading="lazy" alt="La firma: il codice di sei cifre ricevuto via SMS e il pulsante Conferma."><span class="fittizi" data-t="t29">Dati fittizi</span></figure><span data-t="t30"><b>4</b>Firmi con un SMS</span></li>
         </ol>
-        <p class="nota-schermate">Schermate della pagina in produzione, con dati fittizi: il cliente e i numeri sono inventati.</p>
+        <p class="nota-schermate" data-t="t31">Schermate della pagina in produzione, con dati fittizi: il cliente e i numeri sono inventati.</p>
 
         <div class="punti reveal">
-          <div><h4>Legge la bolletta</h4><p>Da un PDF o da una foto, con l'AI. E mostra al cliente che cosa ha capito, così può correggerlo.</p></div>
-          <div><h4>Fa conti veri</h4><p>Parte dai prezzi e dai consumi scritti in bolletta, con le tariffe ARERA e i prezzi all'ingrosso del GME.</p></div>
-          <div><h4>Si firma dal telefono</h4><p>Dal risultato al contratto in pochi minuti, con un codice via SMS. Niente moduli di carta.</p></div>
+          <div><h4 data-t="t32">Legge la bolletta</h4><p data-t="t33">Da un PDF o da una foto, con l'AI. E mostra al cliente che cosa ha capito, così può correggerlo.</p></div>
+          <div><h4 data-t="t34">Fa conti veri</h4><p data-t="t35">Parte dai prezzi e dai consumi scritti in bolletta, con le tariffe ARERA e i prezzi all'ingrosso del GME.</p></div>
+          <div><h4 data-t="t36">Si firma dal telefono</h4><p data-t="t37">Dal risultato al contratto in pochi minuti, con un codice via SMS. Niente moduli di carta.</p></div>
         </div>
 
         <blockquote class="principio reveal">
-          <p>«Il numero mostrato al cliente deve essere vero: un risparmio gonfiato è una promessa che la prima bolletta smentisce.»</p>
-          <cite>Il principio con cui l'ho costruito. Per questo il risparmio è sempre arrotondato per difetto.</cite>
+          <p data-t="t38">«Il numero mostrato al cliente deve essere vero: un risparmio gonfiato è una promessa che la prima bolletta smentisce.»</p>
+          <cite data-t="t39">Il principio con cui l'ho costruito. Per questo il risparmio è sempre arrotondato per difetto.</cite>
         </blockquote>
 
         <div class="tappe reveal">
-          <p class="eyebrow">Dal primo disegno alla produzione in 5 settimane</p>
+          <p class="eyebrow" data-t="t40">Dal primo disegno alla produzione in 5 settimane</p>
           <ol>
-            <li><b>6 ott</b>Il disegno</li>
-            <li><b>8 ott</b>Il primo codice</li>
-            <li><b>20 ott</b>La firma online</li>
-            <li><b>4 nov</b>Il primo collaudo completo</li>
-            <li class="fatto"><b>12 nov</b>In produzione</li>
+            <li data-t="t41"><b>6 ott</b>Il disegno</li>
+            <li data-t="t42"><b>8 ott</b>Il primo codice</li>
+            <li data-t="t43"><b>20 ott</b>La firma online</li>
+            <li data-t="t44"><b>4 nov</b>Il primo collaudo completo</li>
+            <li class="fatto" data-t="t45"><b>12 nov</b>In produzione</li>
           </ol>
         </div>
 
         <div class="canali reveal">
-          <p class="eyebrow">Un motore, tre canali</p>
+          <p class="eyebrow" data-t="t46">Un motore, tre canali</p>
           <ul>
-            <li><span class="stato stato--ok">In produzione</span><strong>Il sito</strong>Le famiglie fanno il confronto da sole.</li>
-            <li><span class="stato stato--ok">In produzione</span><strong>Il preventivatore</strong>Lo usano gli agenti nella dealer station.</li>
-            <li><span class="stato">In progettazione</span><strong>Il totem in negozio</strong>Un PC touch nel punto vendita.</li>
+            <li data-t="t47"><span class="stato stato--ok">In produzione</span><strong>Il sito</strong>Le famiglie fanno il confronto da sole.</li>
+            <li data-t="t48"><span class="stato stato--ok">In produzione</span><strong>Il preventivatore</strong>Lo usano gli agenti nella dealer station.</li>
+            <li data-t="t49"><span class="stato">In progettazione</span><strong>Il totem in negozio</strong>Un PC touch nel punto vendita.</li>
           </ul>
         </div>
 
-        <p class="stack">FastAPI · Claude API · PostgreSQL · Stripe</p>
+        <p class="stack" data-t="t50">FastAPI · Claude API · PostgreSQL · Stripe</p>
       </article>
 
       <article class="feature caso crm">
         <img class="caso__logo reveal" src="assets/myzeus-logo.webp" width="363" height="96" alt="MyZeus">
-        <p class="eyebrow eyebrow--green reveal">In produzione dal 7 settembre 2026</p>
-        <h3 class="reveal">CRM MyZeus</h3>
-        <p class="feature__sub reveal">Clienti, forniture e contratti. In un posto solo.</p>
-        <p class="muted reveal">Il programma dove l'ufficio lavora ogni giorno: segue ogni contratto dalla firma all'attivazione di luce, gas, SIM e fibra, fino alla fattura. Ha preso il posto di Excel e del vecchio sistema.</p>
+        <p class="eyebrow eyebrow--green reveal" data-t="t51">In produzione dal 7 settembre 2026</p>
+        <h3 class="reveal" data-t="t52">CRM MyZeus</h3>
+        <p class="feature__sub reveal" data-t="t53">Clienti, forniture e contratti. In un posto solo.</p>
+        <p class="muted reveal" data-t="t54">Il programma dove l'ufficio lavora ogni giorno: segue ogni contratto dalla firma all'attivazione di luce, gas, SIM e fibra, fino alla fattura. Ha preso il posto di Excel e del vecchio sistema.</p>
 
         <ol class="schermi reveal">
           <li>
             <figure class="browser">
-              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi">Dati fittizi</span></div>
+              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi" data-t="t55">Dati fittizi</span></div>
               <a href="assets/crm/1-contratti.webp" target="_blank" rel="noopener"><img src="assets/crm/1-contratti.webp" width="1440" height="900" loading="lazy" alt="La lista dei contratti in attivazione: le pratiche ferme, quelle in attesa di terzi, il percorso dalla consegna all'attivazione e l'elenco dei contratti."></a>
             </figure>
-            <span><b>1</b>Ogni contratto, passo per passo</span>
+            <span data-t="t56"><b>1</b>Ogni contratto, passo per passo</span>
           </li>
           <li>
             <figure class="browser">
-              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi">Dati fittizi</span></div>
+              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi" data-t="t57">Dati fittizi</span></div>
               <a href="assets/crm/2-forniture.webp" target="_blank" rel="noopener"><img src="assets/crm/2-forniture.webp" width="1440" height="1250" loading="lazy" alt="Le forniture: punti attivi e cessati, consumi annui di luce e gas e il grafico dei consumi di un punto, mese per mese."></a>
             </figure>
-            <span><b>2</b>I consumi di ogni punto</span>
+            <span data-t="t58"><b>2</b>I consumi di ogni punto</span>
           </li>
           <li>
             <figure class="browser">
-              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi">Dati fittizi</span></div>
+              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi" data-t="t59">Dati fittizi</span></div>
               <a href="assets/crm/3-sviluppo.webp" target="_blank" rel="noopener"><img src="assets/crm/3-sviluppo.webp" width="1440" height="1250" loading="lazy" alt="La sezione Sviluppo: le richieste aperte dei colleghi, con priorità e stato, e quelle già fatte."></a>
             </figure>
-            <span><b>3</b>Le richieste dei colleghi</span>
+            <span data-t="t60"><b>3</b>Le richieste dei colleghi</span>
           </li>
         </ol>
-        <p class="nota-schermate">Schermate del CRM vero, con dati fittizi: nomi, codici e numeri sono inventati.</p>
+        <p class="nota-schermate" data-t="t61">Schermate del CRM vero, con dati fittizi: nomi, codici e numeri sono inventati.</p>
 
         <div class="punti reveal">
-          <div><h4>Ogni pratica al suo posto</h4><p>Si vede in che fase è ogni contratto, chi deve fare la prossima mossa e da quanti giorni è fermo.</p></div>
-          <div><h4>Dal contratto alla fattura</h4><p>Quando un servizio si attiva passa in «Da fatturare», e da lì alla prefatturazione e alla contabilità.</p></div>
-          <div><h4>Cresce con chi lo usa</h4><p>I colleghi chiedono le modifiche da «Sviluppo». Ogni versione arriva in «Novità», scritta con le loro parole.</p></div>
+          <div><h4 data-t="t62">Ogni pratica al suo posto</h4><p data-t="t63">Si vede in che fase è ogni contratto, chi deve fare la prossima mossa e da quanti giorni è fermo.</p></div>
+          <div><h4 data-t="t64">Dal contratto alla fattura</h4><p data-t="t65">Quando un servizio si attiva passa in «Da fatturare», e da lì alla prefatturazione e alla contabilità.</p></div>
+          <div><h4 data-t="t66">Cresce con chi lo usa</h4><p data-t="t67">I colleghi chiedono le modifiche da «Sviluppo». Ogni versione arriva in «Novità», scritta con le loro parole.</p></div>
         </div>
 
         <div class="tappe reveal">
-          <p class="eyebrow">In produzione dopo 11 settimane. Da lì, 94 versioni</p>
+          <p class="eyebrow" data-t="t68">In produzione dopo 11 settimane. Da lì, 94 versioni</p>
           <ol>
-            <li><b>19 giu</b>Il primo codice</li>
-            <li class="fatto"><b>7 set</b>In produzione</li>
-            <li><b>30 set</b>Ogni contratto in un posto solo</li>
-            <li><b>12 nov</b>Arrivano le pratiche di Marty</li>
-            <li><b>19 nov</b>La prefatturazione</li>
+            <li data-t="t69"><b>19 giu</b>Il primo codice</li>
+            <li class="fatto" data-t="t70"><b>7 set</b>In produzione</li>
+            <li data-t="t71"><b>30 set</b>Ogni contratto in un posto solo</li>
+            <li data-t="t72"><b>12 nov</b>Arrivano le pratiche di Marty</li>
+            <li data-t="t73"><b>19 nov</b>La prefatturazione</li>
           </ol>
         </div>
 
-        <p class="stack">Django · React · PostgreSQL</p>
+        <p class="stack" data-t="t74">Django · React · PostgreSQL</p>
       </article>
 
       <div class="grid3">
         <article class="tile reveal">
-          <h3>Dealer station</h3>
-          <p class="tile__sub">Dove la rete vendita firma i contratti.</p>
-          <p class="muted">Firma con codice SMS, ticket col backoffice, offerte e campagne. Le CTE delle nuove offerte si compilano da sole.</p>
-          <p class="stack">FastAPI · AWS S3 · HubSpot</p>
+          <h3 data-t="t75">Dealer station</h3>
+          <p class="tile__sub" data-t="t76">Dove la rete vendita firma i contratti.</p>
+          <p class="muted" data-t="t77">Firma con codice SMS, ticket col backoffice, offerte e campagne. Le CTE delle nuove offerte si compilano da sole.</p>
+          <p class="stack" data-t="t78">FastAPI · AWS S3 · HubSpot</p>
         </article>
         <article class="tile reveal">
-          <h3>Preventivatore</h3>
-          <p class="tile__sub">Il comparatore, in tasca all'agente.</p>
-          <p class="muted">Nella dealer station: l'agente sceglie l'offerta, carica la bolletta del cliente e scarica il preventivo in PDF, con gli stessi conti di Marty.</p>
-          <p class="stack">Stesso motore di Marty · PDF</p>
+          <h3 data-t="t79">Preventivatore</h3>
+          <p class="tile__sub" data-t="t80">Il comparatore, in tasca all'agente.</p>
+          <p class="muted" data-t="t81">Nella dealer station: l'agente sceglie l'offerta, carica la bolletta del cliente e scarica il preventivo in PDF, con gli stessi conti di Marty.</p>
+          <p class="stack" data-t="t82">Stesso motore di Marty · PDF</p>
         </article>
         <article class="tile reveal">
-          <h3>Assistente AI</h3>
-          <p class="tile__sub">Le risposte su SII e ARERA, subito.</p>
-          <p class="muted">Base di conoscenza e chatbot che si aggiornano da soli e raccolgono i commenti di chi li usa.</p>
-          <p class="stack">Claude API · RAG · n8n</p>
+          <h3 data-t="t83">Assistente AI</h3>
+          <p class="tile__sub" data-t="t84">Le risposte su SII e ARERA, subito.</p>
+          <p class="muted" data-t="t85">Base di conoscenza e chatbot che si aggiornano da soli e raccolgono i commenti di chi li usa.</p>
+          <p class="stack" data-t="t86">Claude API · RAG · n8n</p>
         </article>
       </div>
 
-      <p class="note">Sono progetti aziendali: qui trovi cosa fanno, non il codice.</p>
+      <p class="note" data-t="t87">Sono progetti aziendali: qui trovi cosa fanno, non il codice.</p>
     </div>
   </section>
 
   <!-- Progetto personale -->
   <section id="ufficio" class="band band--black">
     <div class="wrap center">
-      <p class="eyebrow eyebrow--grey">Progetto personale</p>
-      <h2 class="big">L'Ufficio.<br><span>Dove lavorano i miei agenti AI.</span></h2>
-      <p class="lead">Una stanza per ogni progetto. Jarvis fa il manager e ogni mattina mi manda il riassunto sul telefono. La produzione? Solo col mio sì.</p>
-      <p class="stack stack--dark">Python · Claude Agent SDK · ~2.200 test</p>
+      <p class="eyebrow eyebrow--grey" data-t="t88">Progetto personale</p>
+      <h2 class="big" data-t="t89">L'Ufficio.<br><span>Dove lavorano i miei agenti AI.</span></h2>
+      <p class="lead" data-t="t90">Una stanza per ogni progetto. Jarvis fa il manager e ogni mattina mi manda il riassunto sul telefono. La produzione? Solo col mio sì.</p>
+      <p class="stack stack--dark" data-t="t91">Python · Claude Agent SDK · ~2.200 test</p>
       <img class="shot reveal" src="assets/ufficio.png" width="1281" height="833" loading="lazy"
            alt="La pianta dell'ufficio in pixel art: le stanze dei progetti, le scrivanie degli agenti e l'ufficio di Jarvis.">
     </div>
@@ -195,16 +195,16 @@
 
   <!-- Chi sono -->
   <section id="chi" class="wrap section">
-    <h2 class="title">Chi sono.</h2>
+    <h2 class="title" data-t="t92">Chi sono.</h2>
     <div class="grid2">
       <div class="tile tile--grey">
-        <p class="eyebrow">Competenze</p>
-        <p class="list">Python, SQL, Django, FastAPI, React.<br>Claude API, RAG, n8n.<br>PostgreSQL, Metabase, R.<br>Mercato energetico: SII, ARERA, GME.</p>
+        <p class="eyebrow" data-t="t93">Competenze</p>
+        <p class="list" data-t="t94">Python, SQL, Django, FastAPI, React.<br>Claude API, RAG, n8n.<br>PostgreSQL, Metabase, R.<br>Mercato energetico: SII, ARERA, GME.</p>
       </div>
       <div class="tile tile--grey">
-        <p class="eyebrow">Formazione</p>
-        <p class="list">Magistrale in Data Science, Roma Tre.<br>Laurea in Economia e Big Data, Roma Tre.</p>
-        <p class="muted">Tesi sul rischio di credito con il machine learning, su 2 milioni di prestiti.</p>
+        <p class="eyebrow" data-t="t95">Formazione</p>
+        <p class="list" data-t="t96">Magistrale in Data Science, Roma Tre.<br>Laurea in Economia e Big Data, Roma Tre.</p>
+        <p class="muted" data-t="t97">Tesi sul rischio di credito con il machine learning, su 2 milioni di prestiti.</p>
       </div>
     </div>
   </section>
@@ -213,17 +213,17 @@
 
 <footer id="contatti" class="band band--grey">
   <div class="wrap center">
-    <h2 class="title title--small">Parliamone.</h2>
+    <h2 class="title title--small" data-t="t98">Parliamone.</h2>
     <div class="links">
-      <a href="mailto:lorenzotrumino24@gmail.com">Email ›</a>
-      <a href="https://www.linkedin.com/in/lorenzo-trumino-742349230" target="_blank" rel="noopener">LinkedIn ›</a>
-      <a href="https://github.com/tlorenzo24" target="_blank" rel="noopener">GitHub ›</a>
-      <a href="assets/cv-lorenzo-trumino.pdf" download>CV ›</a>
+      <a href="mailto:lorenzotrumino24@gmail.com" data-t="t99">Email ›</a>
+      <a href="https://www.linkedin.com/in/lorenzo-trumino-742349230" target="_blank" rel="noopener" data-t="t100">LinkedIn ›</a>
+      <a href="https://github.com/tlorenzo24" target="_blank" rel="noopener" data-t="t101">GitHub ›</a>
+      <a href="assets/cv-lorenzo-trumino.pdf" download data-t="t102">CV ›</a>
     </div>
-    <p class="copy">© 2026 Lorenzo Trumino</p>
+    <p class="copy" data-t="t103">© 2026 Lorenzo Trumino</p>
   </div>
 </footer>
 
-<script src="script.js?v=5" defer></script>
+<script src="script.js?v=6" defer></script>
 </body>
 </html>

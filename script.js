@@ -1,7 +1,9 @@
 // I numeri che salgono, i mesi di lavoro e le dissolvenze delle schede.
 // Senza JavaScript, o con «riduci movimento», si vede tutto subito com'è.
 
-const muovi = 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Con «?modifica» nell'indirizzo si apre l'editor dei testi (editor.js): niente animazioni, tutto fermo e visibile.
+const modifica = new URLSearchParams(location.search).has('modifica');
+const muovi = !modifica && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches;
 const DURATA = 1600; // millisecondi per arrivare al numero finale
 
 // I mesi di lavoro: da gennaio 2026 a oggi, ricalcolati a ogni visita.
@@ -50,4 +52,10 @@ if (muovi) {
     });
   }, { threshold: 0.15 });
   document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+}
+
+if (modifica) {
+  const editor = document.createElement('script');
+  editor.src = 'editor.js?v=1';
+  document.body.append(editor);
 }
