@@ -62,16 +62,28 @@ img { max-width: 100%; height: auto; display: block; }
 .kpi__num { font-size: 56px; font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
 .kpi__label { font-size: 14px; color: var(--muted); }
 
-/* Marty, il comparatore: telefoni, punti, principio, tappe e canali */
-.marty h4 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
-.marty p { margin: 0; }
+/* Casi studio (Marty e CRM): logo, schermate, punti, principio, tappe e canali */
+.caso__logo { height: 32px; width: auto; margin-bottom: 8px; }
+.caso h4 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
+.caso p { margin: 0; }
 .telefoni { list-style: none; margin: 40px 0 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .telefoni li { display: flex; flex-direction: column; align-items: center; gap: 14px; }
-.tel { margin: 0; width: 100%; max-width: 200px; aspect-ratio: 520 / 1125; border: 6px solid #1d1d1f; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 18px 40px rgba(0,0,0,.14); }
+.tel { position: relative; margin: 0; width: 100%; max-width: 200px; aspect-ratio: 520 / 1125; border: 6px solid #1d1d1f; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 18px 40px rgba(0,0,0,.14); }
 .tel img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.telefoni span { font-size: 14px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
-.telefoni b { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 12px; }
-.marty .nota-schermate { font-size: 12px; color: var(--muted); margin-top: 18px; }
+.telefoni > li > span, .schermi > li > span { font-size: 14px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
+.telefoni b, .schermi b { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 12px; }
+.fittizi { font-size: 11px; font-weight: 600; line-height: 1; color: #fff; background: rgba(29,29,31,.72); padding: 5px 9px; border-radius: 999px; white-space: nowrap; }
+.tel .fittizi { position: absolute; top: 10px; right: 10px; }
+.schermi { list-style: none; margin: 40px 0 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; }
+.schermi li { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.schermi li:first-child { grid-column: 1 / -1; }
+.browser { margin: 0; width: 100%; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 18px 40px rgba(0,0,0,.12); }
+.browser__barra { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; background: #f0f0f2; border-bottom: 1px solid var(--line); }
+.browser__barra i { width: 10px; height: 10px; border-radius: 50%; background: #d2d2d7; }
+.browser__barra .fittizi { margin-left: auto; }
+.browser a { display: block; cursor: zoom-in; }
+.browser img { display: block; width: 100%; height: auto; }
+.caso .nota-schermate { font-size: 12px; color: var(--muted); margin-top: 18px; }
 .punti { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; text-align: left; margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--line); }
 .punti p { font-size: 15px; color: var(--muted); line-height: 1.5; }
 .principio { margin: 48px 0 0; max-width: 680px; }
@@ -89,7 +101,7 @@ img { max-width: 100%; height: auto; display: block; }
 .canali strong { color: var(--ink); font-size: 17px; font-weight: 600; }
 .stato { align-self: flex-start; margin-bottom: 8px; font-size: 12px; font-weight: 600; color: var(--blue); }
 .stato--ok { color: var(--green); }
-.marty > .stack { margin-top: 40px; }
+.caso > .stack { margin-top: 40px; }
 
 /* Fasce colorate */
 .band { padding: 112px 0; }
@@ -106,6 +118,8 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* Schede */
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.grid3 .tile { padding: 32px; }
 .tile { background: #fff; border-radius: var(--radius); padding: 40px; display: flex; flex-direction: column; gap: 10px; }
 .tile--grey { background: var(--grey); }
 .tile h3 { font-size: 28px; letter-spacing: -0.015em; }
@@ -148,7 +162,7 @@ img { max-width: 100%; height: auto; display: block; }
   .feature__sub { font-size: 20px; }
   .telefoni { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
   .tel { border-width: 5px; border-radius: 24px; }
-  .telefoni span { flex-direction: column; gap: 6px; text-align: center; font-size: 13px; }
+  .telefoni > li > span { flex-direction: column; gap: 6px; text-align: center; font-size: 13px; }
   .punti { grid-template-columns: 1fr; gap: 24px; margin-top: 40px; padding-top: 32px; }
   .principio p { font-size: 21px; }
   .tappe ol { grid-template-columns: 1fr; gap: 18px; text-align: left; }
@@ -157,7 +171,10 @@ img { max-width: 100%; height: auto; display: block; }
   .tappe li::before { left: 0; margin-left: 0; top: 4px; }
   .tappe b { min-width: 52px; }
   .canali ul { grid-template-columns: 1fr; }
-  .grid2 { grid-template-columns: 1fr; }
+  .grid2, .grid3 { grid-template-columns: 1fr; }
+  .grid3 .tile { padding: 28px; }
+  .schermi { grid-template-columns: 1fr; gap: 28px; }
+  .caso__logo { height: 26px; }
   .tile { padding: 28px; }
   .big { font-size: 40px; }
   .lead { font-size: 18px; }

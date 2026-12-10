@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -55,19 +55,20 @@
     <div class="wrap">
       <h2 class="title">Progetti.</h2>
 
-      <article class="feature marty">
+      <article class="feature caso marty">
+        <img class="caso__logo reveal" src="assets/myzeus-logo.webp" width="363" height="96" alt="MyZeus">
         <p class="eyebrow eyebrow--green reveal">In produzione dal 12 novembre 2026</p>
         <h3 class="reveal">Marty</h3>
         <p class="feature__sub reveal">Il comparatore che legge la bolletta.</p>
         <p class="muted reveal">Carichi la bolletta, scopri quanto risparmi, firmi dal telefono. Luce, gas, cellulare e internet in un solo confronto.</p>
 
         <ol class="telefoni reveal">
-          <li><figure class="tel"><img src="assets/marty/1-ingresso.webp" width="520" height="1125" loading="lazy" alt="La pagina di ingresso di Marty: «Quanto risparmi con MyZeus?» e il pulsante per scoprire il risparmio."></figure><span><b>1</b>Entri dal link</span></li>
-          <li><figure class="tel"><img src="assets/marty/2-bolletta.webp" width="520" height="1125" loading="lazy" alt="Marty mostra cosa ha letto nella bolletta: fornitore, offerta, consumo annuo, prezzi e periodo."></figure><span><b>2</b>Legge la bolletta</span></li>
-          <li><figure class="tel"><img src="assets/marty/3-risparmio.webp" width="520" height="1125" loading="lazy" alt="Il risultato: risparmio stimato nel primo anno di circa 490 euro, con la scelta fra prezzo variabile e fisso."></figure><span><b>3</b>Vedi il risparmio</span></li>
-          <li><figure class="tel"><img src="assets/marty/4-firma.webp" width="520" height="1125" loading="lazy" alt="La firma: il codice di sei cifre ricevuto via SMS e il pulsante Conferma."></figure><span><b>4</b>Firmi con un SMS</span></li>
+          <li><figure class="tel"><img src="assets/marty/1-ingresso.webp" width="520" height="1125" loading="lazy" alt="La pagina di ingresso di Marty: «Quanto risparmi con MyZeus?» e il pulsante per scoprire il risparmio."><span class="fittizi">Dati fittizi</span></figure><span><b>1</b>Entri dal link</span></li>
+          <li><figure class="tel"><img src="assets/marty/2-bolletta.webp" width="520" height="1125" loading="lazy" alt="Marty mostra cosa ha letto nella bolletta: fornitore, offerta, consumo annuo, prezzi e periodo."><span class="fittizi">Dati fittizi</span></figure><span><b>2</b>Legge la bolletta</span></li>
+          <li><figure class="tel"><img src="assets/marty/3-risparmio.webp" width="520" height="1125" loading="lazy" alt="Il risultato: risparmio stimato nel primo anno di circa 490 euro, con la scelta fra prezzo variabile e fisso."><span class="fittizi">Dati fittizi</span></figure><span><b>3</b>Vedi il risparmio</span></li>
+          <li><figure class="tel"><img src="assets/marty/4-firma.webp" width="520" height="1125" loading="lazy" alt="La firma: il codice di sei cifre ricevuto via SMS e il pulsante Conferma."><span class="fittizi">Dati fittizi</span></figure><span><b>4</b>Firmi con un SMS</span></li>
         </ol>
-        <p class="nota-schermate">Schermate della pagina in produzione, con un cliente d'esempio: nomi e numeri sono inventati.</p>
+        <p class="nota-schermate">Schermate della pagina in produzione, con dati fittizi: il cliente e i numeri sono inventati.</p>
 
         <div class="punti reveal">
           <div><h4>Legge la bolletta</h4><p>Da un PDF o da una foto, con l'AI. E mostra al cliente che cosa ha capito, così può correggerlo.</p></div>
@@ -103,13 +104,59 @@
         <p class="stack">FastAPI · Claude API · PostgreSQL · Stripe</p>
       </article>
 
-      <div class="grid2">
-        <article class="tile reveal">
-          <h3>CRM MyZeus</h3>
-          <p class="tile__sub">Clienti, forniture e contratti. In un posto solo.</p>
-          <p class="muted">Ticket interni, controlli di fatturazione, file per i servizi di rete. In produzione da settembre 2026, al posto di Excel e del vecchio sistema.</p>
-          <p class="stack">Django · React · PostgreSQL</p>
-        </article>
+      <article class="feature caso crm">
+        <img class="caso__logo reveal" src="assets/myzeus-logo.webp" width="363" height="96" alt="MyZeus">
+        <p class="eyebrow eyebrow--green reveal">In produzione dal 7 settembre 2026</p>
+        <h3 class="reveal">CRM MyZeus</h3>
+        <p class="feature__sub reveal">Clienti, forniture e contratti. In un posto solo.</p>
+        <p class="muted reveal">Il programma dove l'ufficio lavora ogni giorno: segue ogni contratto dalla firma all'attivazione di luce, gas, SIM e fibra, fino alla fattura. Ha preso il posto di Excel e del vecchio sistema.</p>
+
+        <ol class="schermi reveal">
+          <li>
+            <figure class="browser">
+              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi">Dati fittizi</span></div>
+              <a href="assets/crm/1-contratti.webp" target="_blank" rel="noopener"><img src="assets/crm/1-contratti.webp" width="1440" height="900" loading="lazy" alt="La lista dei contratti in attivazione: le pratiche ferme, quelle in attesa di terzi, il percorso dalla consegna all'attivazione e l'elenco dei contratti."></a>
+            </figure>
+            <span><b>1</b>Ogni contratto, passo per passo</span>
+          </li>
+          <li>
+            <figure class="browser">
+              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi">Dati fittizi</span></div>
+              <a href="assets/crm/2-forniture.webp" target="_blank" rel="noopener"><img src="assets/crm/2-forniture.webp" width="1440" height="1250" loading="lazy" alt="Le forniture: punti attivi e cessati, consumi annui di luce e gas e il grafico dei consumi di un punto, mese per mese."></a>
+            </figure>
+            <span><b>2</b>I consumi di ogni punto</span>
+          </li>
+          <li>
+            <figure class="browser">
+              <div class="browser__barra"><i></i><i></i><i></i><span class="fittizi">Dati fittizi</span></div>
+              <a href="assets/crm/3-sviluppo.webp" target="_blank" rel="noopener"><img src="assets/crm/3-sviluppo.webp" width="1440" height="1250" loading="lazy" alt="La sezione Sviluppo: le richieste aperte dei colleghi, con priorità e stato, e quelle già fatte."></a>
+            </figure>
+            <span><b>3</b>Le richieste dei colleghi</span>
+          </li>
+        </ol>
+        <p class="nota-schermate">Schermate del CRM vero, con dati fittizi: nomi, codici e numeri sono inventati.</p>
+
+        <div class="punti reveal">
+          <div><h4>Ogni pratica al suo posto</h4><p>Si vede in che fase è ogni contratto, chi deve fare la prossima mossa e da quanti giorni è fermo.</p></div>
+          <div><h4>Dal contratto alla fattura</h4><p>Quando un servizio si attiva passa in «Da fatturare», e da lì alla prefatturazione e alla contabilità.</p></div>
+          <div><h4>Cresce con chi lo usa</h4><p>I colleghi chiedono le modifiche da «Sviluppo». Ogni versione arriva in «Novità», scritta con le loro parole.</p></div>
+        </div>
+
+        <div class="tappe reveal">
+          <p class="eyebrow">In produzione dopo 11 settimane. Da lì, 94 versioni</p>
+          <ol>
+            <li><b>19 giu</b>Il primo codice</li>
+            <li class="fatto"><b>7 set</b>In produzione</li>
+            <li><b>30 set</b>Ogni contratto in un posto solo</li>
+            <li><b>12 nov</b>Arrivano le pratiche di Marty</li>
+            <li><b>19 nov</b>La prefatturazione</li>
+          </ol>
+        </div>
+
+        <p class="stack">Django · React · PostgreSQL</p>
+      </article>
+
+      <div class="grid3">
         <article class="tile reveal">
           <h3>Dealer station</h3>
           <p class="tile__sub">Dove la rete vendita firma i contratti.</p>
