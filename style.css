@@ -83,6 +83,9 @@ img { max-width: 100%; height: auto; display: block; }
 .browser__barra .fittizi { margin-left: auto; }
 .browser a { display: block; cursor: zoom-in; }
 .browser img { display: block; width: 100%; height: auto; }
+.schermi--misti { grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); align-items: end; }
+.schermi--misti .tel { max-width: 210px; }
+.grid3 .tile:only-child { grid-column: 1 / -1; }
 .caso .nota-schermate { font-size: 12px; color: var(--muted); margin-top: 18px; }
 .punti { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; text-align: left; margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--line); }
 .punti p { font-size: 15px; color: var(--muted); line-height: 1.5; }
