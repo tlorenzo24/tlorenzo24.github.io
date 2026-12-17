@@ -66,7 +66,7 @@ const LOGHI = [
   ['Claude Agent SDK', 'claude'], ['Claude API', 'claude'], ['Claude', 'claude'],
   ['FastAPI', 'fastapi'], ['WordPress', 'wordpress'], ['AWS', 'amazonaws'], ['HubSpot', 'hubspot'],
   ['Django', 'django'], ['React', 'react'], ['PostgreSQL', 'postgresql'], ['Stripe', 'stripe'],
-  ['n8n', 'n8n'], ['Python', 'python'], ['Metabase', 'metabase'], ['R', 'r'], ['Roma Tre', 'romatre'],
+  ['n8n', 'n8n-v2'], ['Python', 'python'], ['Metabase', 'metabase'], ['R', 'r'], ['Roma Tre', 'romatre'],
 ];
 function conLoghi(el) {
   const nomi = LOGHI.map(([n]) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
