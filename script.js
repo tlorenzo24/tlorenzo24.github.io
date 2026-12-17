@@ -59,3 +59,43 @@ if (modifica) {
   editor.src = 'editor.js?v=1';
   document.body.append(editor);
 }
+
+// I loghi accanto alle tecnologie e all'università: si aggiungono qui, al caricamento, così nella pagina resta solo
+// il testo e l'editor non li tocca (con «?modifica» non si aggiungono). Un nome nuovo prende il logo se è in LOGHI.
+const LOGHI = [
+  ['Claude Agent SDK', 'claude'], ['Claude API', 'claude'], ['Claude', 'claude'],
+  ['FastAPI', 'fastapi'], ['WordPress', 'wordpress'], ['AWS', 'amazonaws'], ['HubSpot', 'hubspot'],
+  ['Django', 'django'], ['React', 'react'], ['PostgreSQL', 'postgresql'], ['Stripe', 'stripe'],
+  ['n8n', 'n8n'], ['Python', 'python'], ['Metabase', 'metabase'], ['R', 'r'], ['Roma Tre', 'romatre'],
+];
+function conLoghi(el) {
+  const nomi = LOGHI.map(([n]) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  const cerca = new RegExp('(^|[^\\w])(' + nomi + ')(?![\\w])', 'g');
+  const testi = [];
+  const giro = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  while (giro.nextNode()) testi.push(giro.currentNode);
+  testi.forEach((nodo) => {
+    const s = nodo.textContent;
+    if (!cerca.test(s)) return;
+    cerca.lastIndex = 0;
+    const pezzi = document.createDocumentFragment();
+    let da = 0, m;
+    while ((m = cerca.exec(s))) {
+      const inizio = m.index + m[1].length;
+      pezzi.append(s.slice(da, inizio));
+      const file = LOGHI.find(([n]) => n === m[2])[1];
+      const t = document.createElement('span');
+      t.className = 'tech' + (file === 'romatre' ? ' tech--ateneo' : '');
+      const img = document.createElement('img');
+      img.src = 'assets/loghi/' + file + '.svg';
+      // Il logo dell'università ha già il nome scritto: al posto della parola, col nome come testo alternativo.
+      if (file === 'romatre') { img.alt = m[2]; t.append(img); }
+      else { img.alt = ''; img.setAttribute('aria-hidden', 'true'); t.append(img, m[2]); }
+      pezzi.append(t);
+      da = inizio + m[2].length;
+    }
+    pezzi.append(s.slice(da));
+    nodo.replaceWith(pezzi);
+  });
+}
+if (!modifica) document.querySelectorAll('.stack, #chi .list').forEach(conLoghi);

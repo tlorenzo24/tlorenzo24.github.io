@@ -47,6 +47,10 @@ img { max-width: 100%; height: auto; display: block; }
 .muted { color: var(--muted); font-size: 17px; }
 .stack { font-size: 14px; color: var(--muted); }
 .stack--dark { color: #a1a1a6; }
+.tech { white-space: nowrap; }
+.tech img { display: inline-block; height: 1em; width: auto; margin-right: .35em; vertical-align: -0.15em; opacity: .55; filter: grayscale(1); }
+.stack--dark .tech img { filter: grayscale(1) invert(1); opacity: .7; }
+.tech--ateneo img { height: 1.15em; margin: 0; vertical-align: -0.2em; opacity: .6; }
 .title { font-size: 56px; letter-spacing: -0.025em; text-align: center; margin-bottom: 48px; }
 .title--small { font-size: 48px; margin-bottom: 4px; }
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; font-size: 19px; }
