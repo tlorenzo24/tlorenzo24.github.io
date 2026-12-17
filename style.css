@@ -72,7 +72,7 @@ img { max-width: 100%; height: auto; display: block; }
 .tel { position: relative; margin: 0; width: 100%; max-width: 200px; aspect-ratio: 520 / 1125; border: 6px solid #1d1d1f; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 18px 40px rgba(0,0,0,.14); }
 .tel img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .telefoni > li > span, .schermi > li > span { font-size: 14px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
-.telefoni b, .schermi b { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 12px; }
+.telefoni b, .schermi b { flex-shrink: 0; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 12px; }
 .fittizi { font-size: 11px; font-weight: 600; line-height: 1; color: #fff; background: rgba(29,29,31,.72); padding: 5px 9px; border-radius: 999px; white-space: nowrap; }
 .tel .fittizi { position: absolute; top: 10px; right: 10px; }
 .schermi { list-style: none; margin: 40px 0 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; }
@@ -86,6 +86,7 @@ img { max-width: 100%; height: auto; display: block; }
 .browser img { display: block; width: 100%; height: auto; }
 .schermi--misti { grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); align-items: end; }
 .schermi--misti .tel { max-width: 210px; }
+.schermi--misti li.largo { grid-column: 1 / -1; }
 .grid3 .tile:only-child { grid-column: 1 / -1; }
 .caso .nota-schermate { font-size: 12px; color: var(--muted); margin-top: 18px; }
 .punti { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; text-align: left; margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--line); }
